@@ -744,11 +744,21 @@ img {
   margin-top: -0.5rem;
 }
 
+/* The text column starts at the header column's left edge instead of centering */
+.prose {
+  max-width: 52rem;
+}
+
 /* Headings stay left-aligned here, unlike section headings on the homepage */
 .prose h1,
 .prose h2,
 .prose h3 {
   text-align: start;
+}
+
+/* Without the nav there is nothing to push the GitHub icon to the right edge */
+.top-inner:not(:has(.nav)) .github {
+  margin-inline-start: auto;
 }
 
 .prose h2 {
