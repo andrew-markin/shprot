@@ -744,6 +744,13 @@ img {
   margin-top: -0.5rem;
 }
 
+/* Headings stay left-aligned here, unlike section headings on the homepage */
+.prose h1,
+.prose h2,
+.prose h3 {
+  text-align: start;
+}
+
 .prose h2 {
   margin-top: 2.5rem;
 }
