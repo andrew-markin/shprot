@@ -151,4 +151,6 @@ footer:
   license: "Shprot là phần mềm tự do theo giấy phép GNU GPL v3."
   source: "Mã nguồn"
   issues: "Báo cáo sự cố"
+  privacy: "Chính sách quyền riêng tư"
+  privacy_url: "/privacy/"
 ---

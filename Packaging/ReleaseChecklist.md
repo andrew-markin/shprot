@@ -66,7 +66,9 @@ manifests, copying and updating the previous version's folder:
 
 - `AndrewMarkin.Shprot.yaml` — `PackageVersion`.
 - `AndrewMarkin.Shprot.locale.en-US.yaml` — `PackageVersion`,
-  `ReleaseNotesUrl` (`.../releases/tag/vX.Y`).
+  `ReleaseNotesUrl` (`.../releases/tag/vX.Y`), `PrivacyUrl`
+  (`https://shprot.mayfleet.com/privacy/`; required by winget policy 1.5.1
+  since the 1.8 review, the page itself lives in `Site/content/privacy.md`).
 - `AndrewMarkin.Shprot.installer.yaml` — `PackageVersion`, `ReleaseDate`,
   `InstallerUrl` (`.../releases/download/vX.Y/Shprot-X.Y.exe`),
   `InstallerSha256` (SHA-256 of the released `.exe`),

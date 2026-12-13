@@ -736,3 +736,23 @@ img {
     scroll-behavior: auto;
   }
 }
+
+/* Text pages such as the privacy policy */
+.updated {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin-top: -0.5rem;
+}
+
+.prose h2 {
+  margin-top: 2.5rem;
+}
+
+.prose ul,
+.prose ol {
+  padding-inline-start: 1.5rem;
+}
+
+.prose li {
+  margin: 0.4rem 0;
+}

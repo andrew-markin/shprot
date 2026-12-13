@@ -151,4 +151,6 @@ footer:
   license: "Shprot, GNU GPL v3 lisanslı özgür bir yazılımdır."
   source: "Kaynak kodu"
   issues: "Sorun bildir"
+  privacy: "Gizlilik Politikası"
+  privacy_url: "/privacy/"
 ---

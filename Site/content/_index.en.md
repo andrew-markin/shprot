@@ -153,4 +153,6 @@ footer:
   license: "Shprot is free software licensed under the GNU GPL v3."
   source: "Source code"
   issues: "Report a problem"
+  privacy: "Privacy Policy"
+  privacy_url: "/privacy/"
 ---

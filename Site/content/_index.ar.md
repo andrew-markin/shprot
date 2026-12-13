@@ -151,4 +151,6 @@ footer:
   license: "Shprot برنامج حر مرخّص بموجب GNU GPL v3."
   source: "الشيفرة المصدرية"
   issues: "الإبلاغ عن مشكلة"
+  privacy: "سياسة الخصوصية"
+  privacy_url: "/privacy/"
 ---

@@ -2,7 +2,7 @@ baseURL = "https://shprot.mayfleet.com/"
 title = "Shprot"
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = false
-disableKinds = ["taxonomy", "term", "section", "page", "RSS"]
+disableKinds = ["taxonomy", "term", "section", "RSS"]
 enableRobotsTXT = true
 
 [params]

@@ -151,4 +151,6 @@ footer:
   license: "Shprot نرم‌افزار آزاد با مجوز GNU GPL v3 است."
   source: "کد منبع"
   issues: "گزارش مشکل"
+  privacy: "سیاست حفظ حریم خصوصی"
+  privacy_url: "/privacy/"
 ---
