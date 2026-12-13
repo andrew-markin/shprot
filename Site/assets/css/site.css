@@ -622,6 +622,8 @@ img {
 }
 
 .bottom-inner {
+  /* Match .top-inner/.hero-inner so the footer lines up with the header */
+  max-width: 1200px;
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
