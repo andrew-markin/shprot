@@ -209,10 +209,10 @@
         <article class="card download" data-os="{{ . }}">
           <h3>{{ $d.title }}</h3>
           <p>{{ $d.text | markdownify }}</p>
-          <a class="button" href="{{ index $downloads . }}">{{ partial "icon.html" "download" }}{{ $d.button }}</a>
           {{- with $d.winget }}
           <p class="winget-hint">{{ . }} <code>winget install --id AndrewMarkin.Shprot</code></p>
           {{- end }}
+          <a class="button" href="{{ index $downloads . }}">{{ partial "icon.html" "download" }}{{ $d.button }}</a>
         </article>
         {{- end }}
       </div>

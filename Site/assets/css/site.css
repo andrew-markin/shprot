@@ -575,8 +575,11 @@ img {
 }
 
 .download p {
-  flex: 1;
   margin-bottom: 18px;
+}
+
+.download .button {
+  margin-top: auto; /* align the buttons across the cards */
 }
 
 .download.recommended {
@@ -585,8 +588,7 @@ img {
 }
 
 .winget-hint {
-  flex: none;
-  margin: 14px 0 0;
+  margin: 12px 0 0;
   font-size: 0.9em;
 }
 
