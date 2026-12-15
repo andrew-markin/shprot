@@ -117,6 +117,7 @@ download:
     title: "Windows"
     text: "Windows 10 و 11، ۶۴ بیتی. برای به‌روزرسانی، نسخهٔ جدید را روی نسخهٔ قبلی نصب کنید."
     button: "نصب‌کننده ⁦(.exe)⁩"
+    winget: "یا با winget نصب کنید:"
   deb:
     title: "Ubuntu، Debian"
     text: "⁦Ubuntu 22.04+⁩، ⁦Debian 12+⁩ و توزیع‌های سازگار."

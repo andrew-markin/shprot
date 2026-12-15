@@ -58,7 +58,13 @@ Shprot is available for **Windows** and **Linux** platforms:
 Shprot is available for both Windows and Linux platforms. Choose the appropriate package for your operating system from the **[Releases](../../releases)** section.
 
 ### Windows
-Download the pre-compiled NSIS installer for Windows (`.exe` file). Simply run the downloaded file and follow the setup wizard instructions.
+On Windows 10 / 11, the easiest way is the Windows Package Manager:
+
+    winget install --id AndrewMarkin.Shprot
+
+Updates show up in `winget upgrade` the same way.
+
+Alternatively, download the pre-compiled NSIS installer for Windows (`.exe` file) from **[Releases](../../releases)** and simply run it, following the setup wizard instructions.
 
 To update, just install a newer version over the installed one: the running app is closed, the previous version is replaced, and only one Shprot entry remains in *Apps & features* (entries left by version 1.5 and older are cleaned up too). Uninstalling from *Apps & features* also removes the autostart entry and the Start menu shortcut. For unattended installation, run the installer with the `/S` switch.
 

@@ -117,6 +117,7 @@ download:
     title: "Windows"
     text: "Windows 10 và 11, 64 bit. Để cập nhật, chỉ cần cài phiên bản mới đè lên bản cũ."
     button: "Trình cài đặt (.exe)"
+    winget: "Hoặc cài đặt qua winget:"
   deb:
     title: "Ubuntu, Debian"
     text: "Ubuntu 22.04+, Debian 12+ và các bản phân phối tương thích."

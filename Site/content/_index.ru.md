@@ -117,6 +117,7 @@ download:
     title: "Windows"
     text: "Windows 10 и 11, 64 бит. Для обновления установите новую версию поверх старой."
     button: "Установщик (.exe)"
+    winget: "Или установите через winget:"
   deb:
     title: "Ubuntu, Debian"
     text: "Ubuntu 22.04+, Debian 12+ и совместимые дистрибутивы."

@@ -117,6 +117,7 @@ download:
     title: "Windows"
     text: "Windows 10 ve 11, 64 bit. Güncellemek için yeni sürümü eskisinin üzerine kurun."
     button: "Yükleyici (.exe)"
+    winget: "Alternatif olarak winget ile kurun:"
   deb:
     title: "Ubuntu, Debian"
     text: "Ubuntu 22.04+, Debian 12+ ve uyumlu dağıtımlar."

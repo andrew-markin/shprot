@@ -58,7 +58,13 @@ Shprot 适用于 **Windows** 和 **Linux** 平台：
 Shprot 适用于 Windows 和 Linux 平台。请从 **[Releases](../../releases)** 部分为您的操作系统选择适当的软件包。
 
 ### Windows
-下载适用于 Windows 的预编译 NSIS 安装程序（`.exe` 文件）。只需运行下载的文件并按照安装向导说明操作即可。
+在 Windows 10 / 11 上，最简单的方式是通过 Windows Package Manager 安装：
+
+    winget install --id AndrewMarkin.Shprot
+
+新版本同样会出现在 `winget upgrade` 中。
+
+也可以从 **[Releases](../../releases)** 部分下载适用于 Windows 的预编译 NSIS 安装程序（`.exe` 文件），只需运行下载的文件并按照安装向导说明操作即可。
 
 更新时，只需在已安装版本上直接安装新版本：正在运行的应用程序会被关闭，旧版本会被替换，*应用和功能* 中只会保留一个 Shprot 条目（1.5 及更早版本遗留的条目也会被清理）。通过 *应用和功能* 卸载时，也会移除开机自启动项和开始菜单快捷方式。如需无人值守安装，请使用 `/S` 参数运行安装程序。
 

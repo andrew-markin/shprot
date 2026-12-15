@@ -119,6 +119,7 @@ download:
     title: "Windows"
     text: "Windows 10 and 11, 64-bit. To update, install a newer version over the old one."
     button: "Installer (.exe)"
+    winget: "Or install with winget:"
   deb:
     title: "Ubuntu, Debian"
     text: "Ubuntu 22.04+, Debian 12+ and compatible distributions."

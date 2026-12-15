@@ -117,6 +117,7 @@ download:
     title: "Windows"
     text: "Windows 10 و11، 64 بت. للتحديث ثبّت الإصدار الجديد فوق القديم."
     button: "المثبّت ⁦(.exe)⁩"
+    winget: "أو ثبّته عبر winget:"
   deb:
     title: "Ubuntu وDebian"
     text: "⁦Ubuntu 22.04+⁩ و⁦Debian 12+⁩ والتوزيعات المتوافقة."

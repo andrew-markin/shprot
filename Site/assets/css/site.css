@@ -584,6 +584,16 @@ img {
   box-shadow: 0 0 0 1px var(--accent), var(--shadow);
 }
 
+.winget-hint {
+  flex: none;
+  margin: 14px 0 0;
+  font-size: 0.9em;
+}
+
+.winget-hint code {
+  white-space: nowrap;
+}
+
 /* FAQ */
 
 .faq {

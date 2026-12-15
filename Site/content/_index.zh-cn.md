@@ -117,6 +117,7 @@ download:
     title: "Windows"
     text: "Windows 10 和 11，64 位。更新时直接在旧版本上安装新版本即可。"
     button: "安装程序 (.exe)"
+    winget: "或使用 winget 安装："
   deb:
     title: "Ubuntu、Debian"
     text: "Ubuntu 22.04+、Debian 12+ 及兼容发行版。"
