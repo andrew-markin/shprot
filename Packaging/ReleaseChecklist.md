@@ -60,33 +60,49 @@ Review the draft and publish it manually.
 
 ## 6. winget manifests
 
-For each released version, add a folder
-`Packaging/winget/manifests/a/AndrewMarkin/Shprot/<version>/` with the three
-manifests, copying and updating the previous version's folder:
+The 1.8 submission was merged by hand (PR #456563, 2026-12-15), so
+`AndrewMarkin.Shprot` is now in winget. Since then, manifest updates are
+automatic: on every published release the workflow
+`.github/workflows/winget.yml` runs [winget-releaser][wr], which generates the
+manifests (via Komac) from the previous winget version and opens a PR in
+`microsoft/winget-pkgs` from the `andrew-markin/winget-pkgs` fork. The only
+manual step is merging that PR:
 
-- `AndrewMarkin.Shprot.yaml` — `PackageVersion`.
-- `AndrewMarkin.Shprot.locale.en-US.yaml` — `PackageVersion`,
-  `ReleaseNotesUrl` (`.../releases/tag/vX.Y`), `PrivacyUrl`
-  (`https://shprot.mayfleet.com/privacy/`; required by winget policy 1.5.1
-  since the 1.8 review, the page itself lives in `Site/content/privacy.md`).
-- `AndrewMarkin.Shprot.installer.yaml` — `PackageVersion`, `ReleaseDate`,
-  `InstallerUrl` (`.../releases/download/vX.Y/Shprot-X.Y.exe`),
-  `InstallerSha256` (SHA-256 of the released `.exe`),
-  `DisplayVersion`.
+1. Watch for the PR (a comment by the bot appears in
+   [winget-pkgs](https://github.com/microsoft/winget-pkgs/pulls); the workflow
+   summary in Actions also prints the PR URL via the `pr-url` output).
+2. Check the three manifests in the PR diff (version, SHA-256, `ReleaseDate`,
+   `ReleaseNotesUrl`, `PrivacyUrl` — must be
+   `https://shprot.mayfleet.com/privacy/`, required by winget policy 1.5.1;
+   the page lives in `Site/content/privacy.md`).
+3. Merge it. The community validator (winget-pkgs-bot) then runs and
+   publishes the version, usually within an hour.
 
-Instead of opening a new PR per version (which goes to the back of the validation
-queue), push the new version's folder into the *open* PR of the previous version
-and rename it. The branch is reused since 1.5 (in the fork, branch
-`AndrewMarkin.Shprot-1.5-24a155b7-668c-45fc-8868-48dacd8f6f61`), so validation
-restarts without losing the queue position.
+The action needs the `WINGET_TOKEN` repository secret: a classic PAT of the
+fork account with `public_repo` and `workflow` scopes (`workflow` is required
+for syncing workflow files from upstream winget-pkgs; fine-grained tokens are
+not supported).
 
-- **Remove the previous version's folder in the same push.** The validator
-  accepts exactly one version directory per PR; pushing `X.Y` while `X.(Y-1)`
-  is still there fails with "The pull request contains more than one manifest"
-  and emails validation errors. The folder stays in this repository as an
-  archive — remove it only in the PR branch.
-- `gh pr edit` may fail on an old `gh` (Projects classic deprecation); use
-  `gh api -X PATCH repos/microsoft/winget-pkgs/pulls/<n> -f title=...` instead.
+Notes from the manual era, still useful for debugging a failed run:
+
+- The validator accepts exactly one version directory
+  (`manifests/a/AndrewMarkin/Shprot/<version>/` with the three YAML files) per
+  PR; more than one fails with "The pull request contains more than one
+  manifest" and emails validation errors.
+- The released `.exe` must exist and be downloadable when the workflow runs,
+  so winget-releaser only works with *published* (not draft) releases —
+  release.yml already publishes before this workflow triggers.
+- If the action misbehaves, manifests can still be made by hand: copy
+  `Packaging/winget/manifests/a/AndrewMarkin/Shprot/1.8/` into a new version
+  folder, update `PackageVersion`, `ReleaseDate`, `InstallerUrl`,
+  `InstallerSha256` (SHA-256 of the released `.exe`), `DisplayVersion`,
+  `ReleaseNotesUrl`, and submit via
+  `wingetcreate submit` or a PR from the fork. `gh pr edit` may fail on an old
+  `gh` (Projects classic deprecation); use
+  `gh api -X PATCH repos/microsoft/winget-pkgs/pulls/<n> -f title=...`
+  instead.
+
+[wr]: https://github.com/vedantmgoyal9/winget-releaser
 
 ## Optional sanity checks before publishing the draft
 

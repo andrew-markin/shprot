@@ -1,0 +1,24 @@
+# Open a winget-pkgs PR automatically when a release is published.
+# Releases are built as drafts (see build.yml) and published manually after
+# review — that manual publish is what triggers this workflow, so the
+# release assets are already downloadable by the time it runs.
+name: winget
+
+on:
+  release:
+    types: [released]
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Submit manifests to winget-pkgs
+        uses: vedantmgoyal9/winget-releaser@main
+        with:
+          identifier: AndrewMarkin.Shprot
+          token: ${{ secrets.WINGET_TOKEN }}
+          release-repository: ${{ github.repository }}
+          release-tag: ${{ github.event.release.tag_name }}
